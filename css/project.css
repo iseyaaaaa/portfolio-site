@@ -35,7 +35,7 @@ p {
 .work-details {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    /* align-items: center; */
 
     margin-bottom: 80px;
 
@@ -43,7 +43,6 @@ p {
 
     .work-details-item {
         color: var(--text-color);
-
     }
 }
 

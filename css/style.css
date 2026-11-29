@@ -652,4 +652,9 @@ a {
         justify-content: center;
         align-items: center;
     }
+
+    .recent-project-area:hover>.recent-project-link {
+        opacity: 1;
+        transform: scale(0.92);
+    }
 }
